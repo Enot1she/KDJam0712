@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ксюша, идём за бургерами?</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--red:#c52b27;--ink:#221814;--paper:#fff1d7}
+body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px 16px;background:#901d19;background-image:repeating-linear-gradient(135deg,#a5231f 0 16px,transparent 16px 32px);font:17px/1.45 system-ui,sans-serif;color:var(--ink)}
+main{width:min(100%,480px);background:var(--paper);border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink);border-radius:8px;overflow:hidden}
+header,.details,footer{padding:24px clamp(19px,6vw,34px)}
+header{border-top:12px solid var(--red)}
+.to{margin:0 0 24px;font:700 15px/1.4 monospace;text-transform:uppercase;letter-spacing:.14em;color:#9e211c}
+h1{font-size:clamp(2.5rem,10vw,4.1rem);letter-spacing:-.07em;line-height:.96;margin:0 0 20px;font-weight:900}
+h1 em{color:var(--red);font-style:normal}
+p{margin:0}
+.details{border-block:2px dashed #9e7363;display:grid;gap:16px}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:8px}
+a{color:#93211d;font-weight:700;text-underline-offset:.18em}
+.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:8px 0}
+.options li{padding:10px clamp(8px,2.4vw,14px);background:#ffe5bd;border-radius:4px;overflow-wrap:anywhere}
+.options b{display:block;color:#93211d;margin-bottom:4px}
+.reply{font-size:.92rem}
+small{display:block;color:#9e211c;font:700 14px/1.4 monospace;text-transform:uppercase;letter-spacing:.08em}
+strong{font-size:1.13rem}
+summary{cursor:pointer;color:#93211d;font-weight:750;width:fit-content}
+summary:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+details p{padding:9px 0 0}
+.sign{margin-top:20px;text-align:right;font-size:.95rem}
+@media print{body{background:white;padding:8px;min-height:auto}main{box-shadow:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="to">Для Ксюши</p>
+<h1>Идём за<br><em>бургерами?</em></h1>
+<p>Тот самый сочный бургер, который тебе задолжал Озон.</p>
+</header>
+<section class="details" aria-label="Где и когда">
+<div>
+<small>Где</small><strong>Jam Smash Camp</strong>
+<p>Ростов-на-Дону, ул. Города Волос, 20</p>
+<div class="links">
+<a href="https://jamburgers.ru/" target="_blank" rel="noopener noreferrer">Меню Jam</a>
+<a href="https://yandex.com/maps/org/jam_smash_camp/216236261945/" target="_blank" rel="noopener noreferrer">На карте</a>
+</div>
+</div>
+<div><small>Когда</small><strong>Среда, 9 декабря · 19:30</strong></div>
+<div>
+<small>Где встречаемся?</small>
+<ul class="options">
+<li><b>A</b> Встретимся прямо в Jam</li>
+<li><b>B</b> Встречу тебя рядом с домом и пойдём или поедем в Jam вместе</li>
+</ul>
+<p class="reply">договоримся в TG как тебе удобнее</p>
+</div>
+</section>
+<footer>
+<details><summary>Дресс-код</summary><p>В чём удобно) Шубу и пальто в этот раз оставляем дома. Мы в них уже красиво вышли в свет ахах</p></details>
+<p class="sign">Даня</p>
+</footer>
+</main>
+</body>
+</html>
